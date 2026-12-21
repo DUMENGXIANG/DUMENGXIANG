@@ -8,7 +8,7 @@
 **🦷 Dr. Du · Turning clinical mindsets into interactive decision engines**
 
 [![followers](https://img.shields.io/github/followers/DUMENGXIANG?style=for-the-badge&logo=github&color=1d4e89)](https://github.com/DUMENGXIANG)
-[![repos](https://img.shields.io/github/repos-count/DUMENGXIANG?style=for-the-badge&logo=github&color=b8892b)](https://github.com/DUMENGXIANG?tab=repositories)
+[![repos](https://img.shields.io/badge/repos-3-b8892b?style=for-the-badge&logo=github)](https://github.com/DUMENGXIANG?tab=repositories)
 [![stars](https://img.shields.io/github/stars/DUMENGXIANG?style=for-the-badge&logo=github&color=1e7a5a)](https://github.com/DUMENGXIANG?tab=repositories)
 
 **语言 / Language:** [🇨🇳 中文](#-中文) · [🇬🇧 English](#-english)
