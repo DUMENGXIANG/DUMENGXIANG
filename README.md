@@ -8,7 +8,7 @@
 **🦷 Dr. Du · Turning clinical mindsets into interactive decision engines**
 
 [![followers](https://img.shields.io/github/followers/DUMENGXIANG?style=for-the-badge&logo=github&color=1d4e89)](https://github.com/DUMENGXIANG)
-[![repos](https://img.shields.io/badge/repos-3-b8892b?style=for-the-badge&logo=github)](https://github.com/DUMENGXIANG?tab=repositories)
+[![repos](https://img.shields.io/badge/repos-4-b8892b?style=for-the-badge&logo=github)](https://github.com/DUMENGXIANG?tab=repositories)
 [![stars](https://img.shields.io/github/stars/DUMENGXIANG?style=for-the-badge&logo=github&color=1e7a5a)](https://github.com/DUMENGXIANG?tab=repositories)
 
 **语言 / Language:** [🇨🇳 中文](#-中文) · [🇬🇧 English](#-english)
@@ -95,6 +95,12 @@
 </tr>
 </table>
 
+### 🧰 WorkBuddy 技能库 `35 skills`
+
+精选安装到 WorkBuddy 的 **35 个 AI 技能**，按三类组织：口腔临床与证据（10）、论文写作与科研（20）、学习与病历（5）——证据分级审读、样本量计算、国自然标书、文献检索下载、病历口述转写、解剖自测等。转载自开源社区，附来源与许可映射。
+
+- 📦 [技能仓库](https://github.com/DUMENGXIANG/dental-skills)
+
 ### 🧩 工程化交付标准
 
 - ✅ **内核一致性核对** —— 逐项对照思维内核，修复"账实不符"的规则
@@ -150,6 +156,12 @@ Built on the implant mindset kernel v1.4. From history to plan: **triage into th
 </td>
 </tr>
 </table>
+
+### 🧰 WorkBuddy Skill Library `35 skills`
+
+**35 curated AI skills** installed in WorkBuddy, organized into three categories: Dental Clinical & Evidence (10), Paper Writing & Research (20), Learning & Records (5) — covering GRADE evidence appraisal, sample-size calculation, grant writing, literature retrieval, medical scribe dictation and anatomy quizzes. Curated from open-source repos with full attribution.
+
+- 📦 [Skill Repository](https://github.com/DUMENGXIANG/dental-skills)
 
 ### 🧩 Engineering Standards
 
