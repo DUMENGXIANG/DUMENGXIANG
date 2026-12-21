@@ -8,7 +8,7 @@
 **🦷 Dr. Du · Turning clinical mindsets into interactive decision engines**
 
 [![followers](https://img.shields.io/github/followers/DUMENGXIANG?style=for-the-badge&logo=github&color=1d4e89)](https://github.com/DUMENGXIANG)
-[![repos](https://img.shields.io/badge/repos-4-b8892b?style=for-the-badge&logo=github)](https://github.com/DUMENGXIANG?tab=repositories)
+[![repos](https://img.shields.io/badge/repos-5-b8892b?style=for-the-badge&logo=github)](https://github.com/DUMENGXIANG?tab=repositories)
 [![stars](https://img.shields.io/github/stars/DUMENGXIANG?style=for-the-badge&logo=github&color=1e7a5a)](https://github.com/DUMENGXIANG?tab=repositories)
 
 **语言 / Language:** [🇨🇳 中文](#-中文) · [🇬🇧 English](#-english)
@@ -101,6 +101,13 @@
 
 - 📦 [技能仓库](https://github.com/DUMENGXIANG/dental-skills)
 
+### 🦷 口腔病历生成系统 `v3.0`
+
+离线单文件口腔门诊病历生成工具：**41 个就诊项目**勾选成文（含乳牙列）、91 个诊断按科室分组汇总、**根据诊断与处理智能生成病史草稿**（疼痛特征自动去重织入）、一键导出 Word。数据不出本机，支持无外网局域网部署与 Windows XP 老旧电脑。
+
+- 🖥️ [在线使用](https://dumengxiang.github.io/dental-record-composer/)
+- 📦 [源码仓库](https://github.com/DUMENGXIANG/dental-record-composer)
+
 ### 🧩 工程化交付标准
 
 - ✅ **内核一致性核对** —— 逐项对照思维内核，修复"账实不符"的规则
@@ -162,6 +169,13 @@ Built on the implant mindset kernel v1.4. From history to plan: **triage into th
 **35 curated AI skills** installed in WorkBuddy, organized into three categories: Dental Clinical & Evidence (10), Paper Writing & Research (20), Learning & Records (5) — covering GRADE evidence appraisal, sample-size calculation, grant writing, literature retrieval, medical scribe dictation and anatomy quizzes. Curated from open-source repos with full attribution.
 
 - 📦 [Skill Repository](https://github.com/DUMENGXIANG/dental-skills)
+
+### 🦷 Dental Record Composer `v3.0`
+
+Offline single-file dental charting tool: **41 visit items** with checkbox-driven charting (incl. deciduous dentition), 91 grouped diagnoses, **smart draft history generation from selected diagnoses & procedures** (pain features auto-woven with dedup), one-click Word export. Fully offline, LAN-deployable, compatible with Windows XP.
+
+- 🖥️ [Live](https://dumengxiang.github.io/dental-record-composer/)
+- 📦 [Repository](https://github.com/DUMENGXIANG/dental-record-composer)
 
 ### 🧩 Engineering Standards
 
