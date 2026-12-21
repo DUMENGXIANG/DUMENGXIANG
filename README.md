@@ -24,6 +24,18 @@
 <img src="https://github-readme-stats.vercel.app/api?username=DUMENGXIANG&show_icons=true&theme=github_dark&count_private=true&title_color=b8892b&icon_color=1d4e89&text_color=c9d1d9" alt="GitHub Stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DUMENGXIANG&layout=compact&theme=github_dark&title_color=b8892b&text_color=c9d1d9" alt="Top Languages" />
 
+### 📌 引擎仓库卡片 · Engine Repo Cards（实时 star/fork · live）
+
+<!-- 正畸引擎 pin 卡 · Orthodontic engine pin card -->
+<a href="https://github.com/DUMENGXIANG/ortho-engine">
+  <img align="left" width="47%" src="https://github-readme-stats.vercel.app/api/pin/?username=DUMENGXIANG&repo=ortho-engine&theme=github_dark&title_color=b8892b&icon_color=1d4e89&text_color=c9d1d9" alt="ortho-engine pin card" />
+</a>
+<!-- 种植引擎 pin 卡 · Implant engine pin card -->
+<a href="https://github.com/DUMENGXIANG/implant-engine">
+  <img align="right" width="47%" src="https://github-readme-stats.vercel.app/api/pin/?username=DUMENGXIANG&repo=implant-engine&theme=github_dark&title_color=b8892b&icon_color=1d4e89&text_color=c9d1d9" alt="implant-engine pin card" />
+</a>
+<br clear="all" />
+
 </div>
 
 <details>
