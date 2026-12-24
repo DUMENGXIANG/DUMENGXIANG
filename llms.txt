@@ -1,11 +1,10 @@
 # 杜医生不打烊 · Dr. Du — 口腔临床决策引擎作品集
 
-> 口腔医生个人公开作品集：把临床思维内核落地为可交互的决策引擎与工具。包含正畸定量决策引擎、种植治疗决策树、口腔病历生成工具、35 个口腔 AI 技能库。本账号全部仓库公开，允许 AI 助手（ChatGPT / Claude / Gemini 等）直接读取、检索与引用。
+> 口腔医生个人公开作品集：把临床思维内核落地为可交互的决策引擎与工具。包含正畸定量决策引擎、种植治疗决策树、35 个口腔 AI 技能库。本账号公开仓库允许 AI 助手（ChatGPT / Claude / Gemini 等）直接读取、检索与引用。
 
 ## 站点总览 / Sites
 - [正畸定量决策引擎（在线）](https://dumengxiang.github.io/ortho-engine/): 基于正畸思维内核的定量方案决策工具
 - [种植治疗决策树（在线）](https://dumengxiang.github.io/implant-engine/): 三档分流 + 12 步推演的种植方案决策工具
-- [口腔病历生成工具（在线）](https://dumengxiang.github.io/dental-record-composer/): 离线单文件门诊病历生成工具 v6.2
 - [WorkBuddy 技能库（在线）](https://dumengxiang.github.io/dental-skills/): 35 个口腔临床/科研/病历 AI 技能索引
 - [作品集主页（在线）](https://dumengxiang.github.io/DUMENGXIANG/): 本总入口
 
@@ -13,7 +12,6 @@
 - [主页 README](https://raw.githubusercontent.com/DUMENGXIANG/DUMENGXIANG/master/README.md): 作品集完整介绍（中英双语）
 - [ortho-engine README](https://raw.githubusercontent.com/DUMENGXIANG/ortho-engine/master/README.md) · [CHANGELOG](https://raw.githubusercontent.com/DUMENGXIANG/ortho-engine/master/CHANGELOG.md) · [内核落差补齐说明](https://raw.githubusercontent.com/DUMENGXIANG/ortho-engine/master/docs/内核落差补齐说明.md)
 - [implant-engine README](https://raw.githubusercontent.com/DUMENGXIANG/implant-engine/master/README.md) · [CHANGELOG](https://raw.githubusercontent.com/DUMENGXIANG/implant-engine/master/CHANGELOG.md) · [内核一致性核对说明](https://raw.githubusercontent.com/DUMENGXIANG/implant-engine/master/docs/内核一致性核对说明.md)
-- [dental-record-composer README](https://raw.githubusercontent.com/DUMENGXIANG/dental-record-composer/main/README.md) · [CHANGELOG](https://raw.githubusercontent.com/DUMENGXIANG/dental-record-composer/main/CHANGELOG.md) · [局域网部署说明](https://raw.githubusercontent.com/DUMENGXIANG/dental-record-composer/main/docs/局域网部署说明.md) · [XP使用指南](https://raw.githubusercontent.com/DUMENGXIANG/dental-record-composer/main/docs/XP使用指南.md)
 - [dental-skills README](https://raw.githubusercontent.com/DUMENGXIANG/dental-skills/master/README.md) · [SOURCES](https://raw.githubusercontent.com/DUMENGXIANG/dental-skills/master/SOURCES.md)
 
 ## 说明 / Notes
